@@ -1,0 +1,141 @@
+\documentclass[conference]{HSLtran}
+\usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{algorithmic}
+\usepackage{graphicx}
+\usepackage{textcomp}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{lipsum}
+\begin{document}
+
+% TODO: Replace [TEAMNAME] with your team name, and [DIVISION] with Small, Middle or Large.
+\title{[TEAMNAME] Team Description Paper for RoboCup 2027 HSL [DIVISION] Division}
+
+% TODO: Insert authors. This should *not* be a complete list of team members.
+\author{\IEEEauthorblockN{1\textsuperscript{st} Given Name Surname}
+\IEEEauthorblockA{\textit{dept. name of organization (of Aff.)} \\
+\textit{name of organization (of Aff.)}\\
+City, Country \\
+email address or ORCID}
+\and
+\IEEEauthorblockN{2\textsuperscript{nd} Given Name Surname}
+\IEEEauthorblockA{\textit{dept. name of organization (of Aff.)} \\
+\textit{name of organization (of Aff.)}\\
+City, Country \\
+email address or ORCID}
+\and
+\IEEEauthorblockN{3\textsuperscript{rd} Given Name Surname}
+\IEEEauthorblockA{\textit{dept. name of organization (of Aff.)} \\
+\textit{name of organization (of Aff.)}\\
+City, Country \\
+email address or ORCID}
+\and
+\IEEEauthorblockN{4\textsuperscript{th} Given Name Surname}
+\IEEEauthorblockA{\textit{dept. name of organization (of Aff.)} \\
+\textit{name of organization (of Aff.)}\\
+City, Country \\
+email address or ORCID}
+\and
+\IEEEauthorblockN{5\textsuperscript{th} Given Name Surname}
+\IEEEauthorblockA{\textit{dept. name of organization (of Aff.)} \\
+\textit{name of organization (of Aff.)}\\
+City, Country \\
+email address or ORCID}
+\and
+\IEEEauthorblockN{6\textsuperscript{th} Given Name Surname}
+\IEEEauthorblockA{\textit{dept. name of organization (of Aff.)} \\
+\textit{name of organization (of Aff.)}\\
+City, Country \\
+email address or ORCID}
+}
+
+% TODO: Insert link to your application video.
+\video{https://www.youtube.com/watch?v=6JIs1AJUyJs}
+
+% TODO: Insert link to your software release, if available.
+\software{https://github.com/RoboCup-HumanoidSoccerLeague}
+
+\reusedcomponents{Attribute all significant third-party software components specific to playing soccer used by your team. Standard libraries (e.g. NumPy, ROS2) do not need to be included. For each entry, specify: Scope, original author, and a link to the repository or official release. If no software components were reused, write ``None''. Example: \\
+\\
+Obstacle Detection: Team Example, \url{https://github.com/RoboCup-HumanoidSoccerLeague/HSL-Rules}\\
+}
+
+\maketitle
+
+\hardwarespecs{
+	name={Example Robot},
+	image={example-image},
+	height={90 cm},
+	weight={12 kg},
+	armlength={35 cm},
+	leglength={45 cm},
+	dof={20},
+	actuators={Dynamixel MX-64, MX-106},
+	sensors={RGB Camera, 9-DOF IMU, FSR},
+	computing={Intel NUC i7, STM32},
+	materials={Aluminum 6061, Carbon Fiber},
+	electronics={CM730},
+	batteries={4S LiPo 5000 mAh},
+	walkingspeed={0.4 m/s},
+	sourceurl={n/a},
+	physicalstop={}
+}
+
+\hardwarespecs{
+	name={Example Robot 2},
+	image={example-image},
+	height={90 cm},
+	weight={12 kg},
+	armlength={35 cm},
+	leglength={45 cm},
+	dof={20},
+	actuators={Dynamixel MX-64, MX-106},
+	sensors={RGB Camera, 9-DOF IMU, FSR},
+	computing={Intel NUC i7, STM32},
+	materials={Aluminum 6061, Carbon Fiber},
+	electronics={CM730},
+	batteries={4S LiPo 5000 mAh},
+	walkingspeed={0.4 m/s},
+	sourceurl={n/a},
+	physicalstop={}
+}
+
+% Everything from here on should be max. 4 pages, excluding references.
+
+\begin{abstract}
+This is the abstract. It should give a brief overview of your team. Do Not Use Symbols, Special Characters, Footnotes, or Math in Paper Title or Abstract.
+\end{abstract}
+
+\section{Introduction}
+
+This is the official \LaTeX template for the qualification materials of the RoboCup Humanoid Soccer League. It is based on the IEEEtran template with some modifications for the RoboCup purpose. For details on required content and page limits, please refer to the call for participation.
+
+\section{Title Page}
+
+The title page contains general information about your team. The \texttt{\textbackslash video} command is used to link to a video of your robots abilities. Please ensure that the video is publicly accessible worldwide and that it stays accessible even after the competition. Youtube videos are preferred. The \texttt{\textbackslash software} command is used to include a link to your open source software repository. Please ensure that the link is publicly accessible.
+
+The \texttt{\textbackslash reusedcomponents} command is used to list software components your team reuses from other teams or companies. Standard libraries (e.g. NumPy, ROS2) do not need to be listed. If you are unsure whether a component should be listed, it is best to include it in the list. Declarations must include the scope, the name of the original author and a link where the original code can be accessed. If your team does not reuse any software, please state ``None.'', do not skip the declaration.
+
+\section{Hardware Specifications}
+
+On the page(s) following the title page, the hardware specifications of the robots should be listed. The \texttt{\textbackslash hardwarespecs} command can be used for this. There should be one entry for each unique type of robot you intend to use in the competition. If your team uses multiple identical robots, only one entry needs to be made for them. Robot platforms that do not have their robot specifications listed and approved will not be allowed to participate in the competition. Please refer to the call for participation and the HSL rulebook for rules on changing robot platforms after submitting the qualification materials.
+
+\section{Team Description}
+
+After the hardware specifications, the team description section begins. The page limits, as well as topics that should be addressed, are specified in the call for participation. No specific formatting or content guidelines are prescribed for this section of the template.
+
+\section{More Text}
+\lipsum{}
+
+\begin{thebibliography}{1}
+	
+\bibitem{citekey} Kitano, Hiroaki, et al. "Robocup: The robot world cup initiative." Proceedings of the first international conference on Autonomous agents. 1997.
+
+\bibitem{citekey2} Noda, Itsuki, et al. "RoboCup-97: The first robot world cup soccer games and conferences." AI magazine 19.3 (1998): 49-49.
+
+\bibitem{citekey3} Asada, Minoru, et al. "RoboCup: Today and tomorrow—What we have learned." Artificial intelligence 110.2 (1999): 193-214.
+	
+\end{thebibliography}
+
+\end{document}
